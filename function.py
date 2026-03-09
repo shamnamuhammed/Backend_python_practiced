@@ -248,10 +248,10 @@
 #     print("its an prime number")
 # check(9)
 
-def maximum(num):
-    max=num[0]
-    for x in num:
-        if x>max:
-            max=x
-    return max
-print(maximum([1,2,3,4,56,6,7]))
+# def maximum(num):
+#     max=num[0]
+#     for x in num:
+#         if x>max:                                 #Function to return maximum number in list
+#             max=x
+#     return max
+# print(maximum([1,2,3,4,56,6,7]))
